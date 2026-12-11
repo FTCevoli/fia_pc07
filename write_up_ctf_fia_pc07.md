@@ -40,7 +40,7 @@ Kiểm tra thư mục `Documents`, phát hiện một tệp tin có tên khá l�
 
 Đào sâu vào các thư mục con trong `AppData`, phát hiện một tệp bắt gói tin mạng mang tên `conversation.pcapng`.
 
-* **Phân tích bằng Wireshark:**
+* **Phân tích bằng Wireshark:** 
   * Kiểm tra thống kê giao thức (*Statistics -> Protocol Hierarchy*), nhận thấy hơn 90% lưu lượng là dữ liệu **VoIP (SIP/RTP)**.
   * Lọc theo giao thức `sip` (*Telephony -> VoIP Calls*), phát hiện 3 cuộc gọi được thực hiện từ `FIAgent007` (`192.168.10.107`), trong đó có 2 cuộc gọi hoàn tất (`COMPLETED`) tới `"Matcha Heaven"` và `"Mr. Robot"`.
 Sau khi kiểm tra **Protocol Hierarchy** trong Wireshark, lưu lượng VoIP chiếm hơn 90% tổng gói tin. Lọc theo giao thức SIP ghi nhận 3 phiên cuộc gọi:
@@ -91,7 +91,6 @@ Phát hiện 1 commit "oops, should not upload here.." mặc dù phiên bản m�
    ```text
    part 1/3: w3lc0m3_t0_f14
    ```
----
  thêm vào đó
 *"safe"* -> có 1 tệp có mật khẩu trong file ```.rar```, nội dung có 1 file âm thanh chúc mừng, có thể đây là final round. 
 
@@ -108,10 +107,10 @@ Ghép nối 3 mảnh ghép tìm được theo đúng thứ tự, ta thu được
 ```
 **Master Key hoàn chỉnh:**
 ```text
-w3lc0m3_t0_f14_y0u_g0t_th3_0c34n_control_is_an_illusion
+FIA{w3lc0m3_t0_f14_y0u_g0t_th3_0c34n_control_is_an_illusion}
 ```
 
-Sử dụng mật khẩu trên để giải nén tệp `FIA_Entrance_Exam_Leaked.rar` và mở tệp bên trong, ta thu được Flag chính thức của thử thách:
+Sử dụng mật khẩu trên để giải nén tệp `FIA_Entrance_Exam_Leaked.rar` thành công và mở tệp bên trong, ta thu được Flag chính thức của toàn bộ đề bài. 
 
 > **Flag:** `FIA{w3lc0m3_t0_f14_y0u_g0t_th3_0c34n_control_is_an_illusion}`
 
